@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yusfian Braman Tio - Information Systems Student, Tech Enthusiast, and Project Builder. Portfolio of digital solutions, leadership, and innovation.">
+    <meta name="keywords" content="Yusfian Braman Tio, Information Systems, Portfolio, Developer, UI/UX, UTM, Indonesia">
+    <title>Yusfian Braman Tio | Portfolio</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config for Custom Colors/Fonts -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans:['Inter', 'sans-serif'] },
+                    colors: {
+                        dark: '#0a0a0a',
+                        darker: '#050505',
+                        card: '#141414',
+                        accent1: '#3b82f6', /* Electric Blue */
+                        accent2: '#8b5cf6', /* Purple */
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0a0a0a; color: #e5e5e5; }
+        .glass-nav { background: rgba(10, 10, 10, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        .glass-card { background: rgba(20, 20, 20, 0.6); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.3s ease; }
+        .glass-card:hover { border-color: rgba(59, 130, 246, 0.5); transform: translateY(-5px); box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.2); }
+        .gradient-text { background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .fade-in-up { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .fade-in-up.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased selection:bg-accent1 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#home" class="text-xl font-bold tracking-tighter text-white">
+                    YBT<span class="text-accent1">.</span>
+                </a>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                    <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                    <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+                <a href="#contact" class="hidden md:inline-flex items-center justify-center px-5 py-2 text-sm font-medium text-white transition-all bg-white/10 rounded-full hover:bg-white/20">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background Orbs -->
+        <div class="absolute top-0 -left-4 w-72 h-72 bg-accent2 rounded-full mix-blend-multiply filter blur-[128px] opacity-30 animate-blob"></div>
+        <div class="absolute top-0 -right-4 w-72 h-72 bg-accent1 rounded-full mix-blend-multiply filter blur-[128px] opacity-30 animate-blob animation-delay-2000"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1 reveal">
+                    <div class="inline-flex items-center px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300 mb-6">
+                        <span class="w-2 h-2 rounded-full bg-green-500 mr-2 animate-pulse"></span> Available for work
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-bold tracking-tight text-white mb-4">
+                        Hi, I'm <br>
+                        <span class="bg-gradient-to-r from-accent1 to-accent2 gradient-text">Yusfian Braman Tio</span>
+                    </h1>
+                    <h2 class="text-xl lg:text-2xl font-medium text-gray-300 mb-6">
+                        Information Systems Student | Tech Enthusiast | Project Builder
+                    </h2>
+                    <p class="text-base text-gray-400 mb-8 max-w-lg leading-relaxed">
+                        Building impactful digital solutions through technology, leadership, and innovation.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#projects" class="px-6 py-3 rounded-full bg-white text-black font-semibold hover:bg-gray-200 transition-all hover:scale-105">View Projects</a>
+                        <a href="https://wa.me/6285708178332?text=Halo%20Yusfian%2C%20saya%20tertarik%20untuk%20berkolaborasi." target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-white/10 text-white font-semibold border border-white/10 hover:bg-white/20 transition-all hover:scale-105">Contact Me</a>
+                    </div>
+                </div>
+                <!-- Profile Image -->
+                <div class="order-1 lg:order-2 flex justify-center reveal lg:justify-end relative">
+                    <div class="relative w-72 h-72 lg:w-96 lg:h-96 rounded-full p-2 bg-gradient-to-tr from-accent1 to-accent2">
+                        <img src="yusfian-foto.jpeg" alt="Yusfian Braman Tio" class="rounded-full w-full h-full object-cover object-[center_20%] border-4 border-dark bg-dark">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="py-24 bg-darker border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 reveal">
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-accent1 uppercase mb-3">About Me</h3>
+                    <h2 class="text-3xl font-bold text-white mb-6">Driven by Curiosity, Built on Leadership.</h2>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        An active and highly curious Information Systems student with strong leadership experience, proven ability to manage teams, and a passion for building impactful digital solutions. Known for contributing innovative ideas and maintaining a positive, collaborative environment.
+                    </p>
+                    <div class="flex gap-4 text-sm font-medium">
+                        <div class="flex items-center text-gray-300"><i class="fa-solid fa-check text-accent1 mr-2"></i> Leadership</div>
+                        <div class="flex items-center text-gray-300"><i class="fa-solid fa-check text-accent1 mr-2"></i> Problem Solving</div>
+                        <div class="flex items-center text-gray-300"><i class="fa-solid fa-check text-accent1 mr-2"></i> Teamwork</div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#" class="inline-flex items-center text-sm font-semibold text-accent1 hover:text-accent2 transition-colors">
+                            <i class="fa-solid fa-download mr-2"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-accent1 uppercase mb-3">Education</h3>
+                    <div class="glass-card p-6 rounded-2xl relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+                            <i class="fa-solid fa-graduation-cap text-6xl text-accent1"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">Bachelor's Degree in Information Systems</h4>
+                        <p class="text-accent2 font-medium mt-1">Universitas Trunojoyo Madura</p>
+                        <p class="text-sm text-gray-500 mt-2"><i class="fa-regular fa-calendar mr-2"></i> 2023 – Present</p>
+                        <p class="text-gray-400 mt-4 text-sm">Focusing on software development, UI/UX design, database management, and tech leadership.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Work -->
+    <section id="experience" class="py-24 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center mb-16">
+                <h3 class="text-sm font-bold tracking-widest text-accent1 uppercase mb-3">Journey</h3>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Experience & Leadership</h2>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Org 1 -->
+                <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col md:flex-row gap-6 items-start">
+                    <div class="md:w-1/4 text-sm text-gray-500 font-medium pt-1">2026 – Present</div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-white">Chairman</h4>
+                        <p class="text-accent1 font-medium mb-3">Creative Computer Club (CCC)</p>
+                        <p class="text-gray-400 text-sm">Leading the organization's strategic vision, managing divisions, and driving technical initiatives for the campus community.</p>
+                    </div>
+                </div>
+
+                <!-- Org 2 -->
+                <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col md:flex-row gap-6 items-start">
+                    <div class="md:w-1/4 text-sm text-gray-500 font-medium pt-1">Recent</div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-white">Co Event Organizer</h4>
+                        <p class="text-accent1 font-medium mb-3">Google Developer Groups on Campus</p>
+                        <p class="text-gray-400 text-sm">Organized major tech events, handled speaker relations, and managed event logistics to foster a thriving developer community.</p>
+                    </div>
+                </div>
+
+                <!-- Work 1 -->
+                <div class="glass-card p-6 md:p-8 rounded-2xl flex flex-col md:flex-row gap-6 items-start">
+                    <div class="md:w-1/4 text-sm text-gray-500 font-medium pt-1">Professional Work</div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-white">Event Organizer / Media Staff</h4>
+                        <p class="text-accent1 font-medium mb-3">ENCA Production & NDM Studio</p>
+                        <p class="text-gray-400 text-sm">Handled large-scale regional events and weddings at ENCA. Served as a Photographer & Editor at NDM Studio, ensuring high-quality media delivery.</p>
+                    </div>
+                </div>
+
+                <!-- Additional Roles -->
+                <div class="flex items-center gap-4 text-sm text-gray-400 mt-6 px-4">
+                    <i class="fa-solid fa-arrow-turn-right text-accent2"></i>
+                    <p><strong>Previous Roles:</strong> Head of Education Division (CCC), Public Speaking Staff, FORMABA Staff.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-darker border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-accent1 uppercase mb-3">Portfolio</h3>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Featured Projects</h2>
+                </div>
+                <a href="#" class="text-sm font-medium text-gray-400 hover:text-white transition-colors">View Github <i class="fa-brands fa-github ml-1"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full group">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden">
+                        <!-- Placeholder for Project Image -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center text-gray-500 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-mobile-screen text-4xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h4 class="text-xl font-bold text-white mb-2">RIMBAWALA Mobile App</h4>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">A mobile application solution developed to address specific environmental or community needs.</p>
+                        <div class="flex gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">Flutter</span>
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">Firebase</span>
+                        </div>
+                        <a href="#" class="text-sm font-semibold text-accent1 hover:text-white transition-colors w-max">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full group">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center text-gray-500 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-laptop-code text-4xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h4 class="text-xl font-bold text-white mb-2">B-SMART Innovillage</h4>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">A funded technology prototype designed for smart village innovation and digitization.</p>
+                        <div class="flex gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">IoT</span>
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">Web App</span>
+                        </div>
+                        <a href="#" class="text-sm font-semibold text-accent1 hover:text-white transition-colors w-max">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card rounded-2xl overflow-hidden flex flex-col h-full group">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center text-gray-500 group-hover:scale-105 transition-transform duration-500">
+                            <i class="fa-solid fa-camera text-4xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h4 class="text-xl font-bold text-white mb-2">ndmstudio.id</h4>
+                        <p class="text-gray-400 text-sm mb-4 flex-grow">Professional portfolio and service booking website developed for NDM Studio photography.</p>
+                        <div class="flex gap-2 mb-6">
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">PHP</span>
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">MySQL</span>
+                            <span class="px-2 py-1 bg-white/5 rounded text-xs text-gray-300">Tailwind</span>
+                        </div>
+                        <a href="#" class="text-sm font-semibold text-accent1 hover:text-white transition-colors w-max">View Project &rarr;</a>
+                    </div>
+                </div>
+
+                 <!-- Project List for others -->
+                 <div class="md:col-span-2 xl:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                    <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02] hover:bg-white/5 transition-colors">
+                        <h4 class="text-white font-bold text-md">Lost Report System UTM</h4>
+                        <p class="text-xs text-gray-500 mt-1">Campus reporting system</p>
+                    </div>
+                    <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02] hover:bg-white/5 transition-colors">
+                        <h4 class="text-white font-bold text-md">EcoRecycle Prototype</h4>
+                        <p class="text-xs text-gray-500 mt-1">Sustainability tech solution</p>
+                    </div>
+                    <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02] hover:bg-white/5 transition-colors">
+                        <h4 class="text-white font-bold text-md">UKM Triple-C Landing Page</h4>
+                        <p class="text-xs text-gray-500 mt-1">Educational front-page design</p>
+                    </div>
+                    <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02] hover:bg-white/5 transition-colors">
+                        <h4 class="text-white font-bold text-md">Bukhur Gomaya Website</h4>
+                        <p class="text-xs text-gray-500 mt-1">E-commerce / Business site</p>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Skills Section -->
+    <section id="skills" class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Achievements -->
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-accent2 uppercase mb-8">Achievements</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 p-4 glass-card rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-yellow-500/10 flex items-center justify-center text-yellow-500 text-xl flex-shrink-0">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Grand Champion</h4>
+                                <p class="text-sm text-gray-400">SORE Competition 2025</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 glass-card rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-blue-500/10 flex items-center justify-center text-blue-500 text-xl flex-shrink-0">
+                                <i class="fa-solid fa-medal"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Gold Medal (Technology Category)</h4>
+                                <p class="text-sm text-gray-400">National Innovation Awards</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 glass-card rounded-xl">
+                            <div class="w-12 h-12 rounded-full bg-green-500/10 flex items-center justify-center text-green-500 text-xl flex-shrink-0">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold">Funded Project</h4>
+                                <p class="text-sm text-gray-400">Innovillage Telkom</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 mt-4">
+                            <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02]">
+                                <h4 class="text-white font-bold text-sm">Silver Medal</h4>
+                                <p class="text-xs text-gray-500">Intl. Essay Competition</p>
+                            </div>
+                            <div class="p-4 border border-white/5 rounded-xl bg-white/[0.02]">
+                                <h4 class="text-white font-bold text-sm">Top 9 Finalist</h4>
+                                <p class="text-xs text-gray-500">DISCO Data Mining</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div>
+                    <h3 class="text-sm font-bold tracking-widest text-accent1 uppercase mb-8">Technical & Soft Skills</h3>
+                    
+                    <div class="mb-8">
+                        <h4 class="text-white font-medium mb-4 flex items-center"><i class="fa-solid fa-code text-gray-500 mr-2"></i> Tech Stack</h4>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">Flutter</span>
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">Firebase</span>
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">PHP</span>
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">MySQL</span>
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">UI/UX Design</span>
+                            <span class="px-4 py-2 border border-white/10 rounded-full text-sm text-gray-300 hover:border-accent1 transition-colors cursor-default">Figma</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-white font-medium mb-4 flex items-center"><i class="fa-solid fa-users text-gray-500 mr-2"></i> Soft Skills</h4>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 bg-white/5 rounded-lg text-sm text-gray-300">Leadership</span>
+                            <span class="px-4 py-2 bg-white/5 rounded-lg text-sm text-gray-300">Team Management</span>
+                            <span class="px-4 py-2 bg-white/5 rounded-lg text-sm text-gray-300">Public Speaking</span>
+                            <span class="px-4 py-2 bg-white/5 rounded-lg text-sm text-gray-300">Communication</span>
+                            <span class="px-4 py-2 bg-white/5 rounded-lg text-sm text-gray-300">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-darker border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-bold text-white mb-6">Let's build something <br><span class="gradient-text bg-gradient-to-r from-accent1 to-accent2">great together.</span></h2>
+                    <p class="text-gray-400 mb-8 max-w-md">I'm currently open for new opportunities, collaborations, and freelance projects. Feel free to reach out!</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-white mr-4">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Email</p>
+                                <a href="mailto:yusfianb@gmail.com" class="text-white font-medium hover:text-accent1 transition-colors">yusfianb@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-white mr-4">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Phone / WhatsApp</p>
+                                <a href="https://wa.me/6285708178332" target="_blank" rel="noopener noreferrer" class="text-white font-medium hover:text-accent1 transition-colors">+62 857 0817 8332</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-white mr-4">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Location</p>
+                                <p class="text-white font-medium">Bangkalan, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass-card p-8 rounded-2xl">
+                    <form onsubmit="event.preventDefault(); alert('Form logic goes here!');" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Name</label>
+                            <input type="text" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent1 transition-colors" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Email</label>
+                            <input type="email" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent1 transition-colors" placeholder="john@example.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-400 mb-1">Message</label>
+                            <textarea rows="4" class="w-full bg-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-accent1 transition-colors" placeholder="How can I help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 px-4 bg-white text-black font-bold rounded-lg hover:bg-gray-200 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-white/5 text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center">
+            <div class="flex space-x-6 mb-4">
+                <a href="#" class="text-gray-500 hover:text-white transition-colors text-xl"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="text-gray-500 hover:text-white transition-colors text-xl"><i class="fa-brands fa-github"></i></a>
+                <a href="https://instagram.com/yusfiann.b" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-white transition-colors text-xl"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <p class="text-gray-600 text-sm">© 2026 Yusfian Braman Tio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS for scroll reveal animation -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const reveals = document.querySelectorAll(".reveal");
+            // Add base class
+            reveals.forEach(r => r.classList.add("fade-in-up"));
+
+            const revealOnScroll = function() {
+                for (let i = 0; i < reveals.length; i++) {
+                    const windowHeight = window.innerHeight;
+                    const elementTop = reveals[i].getBoundingClientRect().top;
+                    const elementVisible = 100;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveals[i].classList.add("visible");
+                    }
+                }
+            };
+            window.addEventListener("scroll", revealOnScroll);
+            revealOnScroll(); // trigger on load
+        });
+    </script>
+</body>
+</html>
